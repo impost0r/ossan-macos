@@ -1,0 +1,430 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		00C04686A98CF3AD1CA6848C /* FdLeakPass.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B04AB7AB2CAAD60EECF3F84 /* FdLeakPass.swift */; };
+		191BECEF5F4E8301F14517D1 /* ESClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4317DB68D9561B9BC63BA3FE /* ESClient.swift */; };
+		2AED6DCE0884F86217A90618 /* ProcessState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A92FD5F03189461DFFB1640 /* ProcessState.swift */; };
+		2D1168A7C6BBB2D2CD20DA06 /* ThreadInjectPass.swift in Sources */ = {isa = PBXBuildFile; fileRef = C369EE2082DB4CE6B906C5A8 /* ThreadInjectPass.swift */; };
+		2D494911B77CF243DECCF5BD /* MachPortsPass.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C3C9A8D51F977F9B0D3F1CA /* MachPortsPass.swift */; };
+		35E0EEE5DB6611D25BABDC38 /* ProcFlagsPass.swift in Sources */ = {isa = PBXBuildFile; fileRef = 449C63091B6F1C09AC248F51 /* ProcFlagsPass.swift */; };
+		54191D65829ED92BB054A7A2 /* Report.swift in Sources */ = {isa = PBXBuildFile; fileRef = F04FBA0B6741DDA2BCD0FD53 /* Report.swift */; };
+		6D848D4DDC3A9F731EC85446 /* CodeIntegrityPass.swift in Sources */ = {isa = PBXBuildFile; fileRef = 419250D13AA58B30523E0ABA /* CodeIntegrityPass.swift */; };
+		76472781A117B9455ED3654B /* Severity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66633B1EFEE70BB0AD121752 /* Severity.swift */; };
+		7FCBAEC18D379DEFC1911F8E /* FixedMmapPass.swift in Sources */ = {isa = PBXBuildFile; fileRef = 946E6F2792B655190627268D /* FixedMmapPass.swift */; };
+		82CAC4F793B79ADE18FF51EF /* ArgumentParser in Frameworks */ = {isa = PBXBuildFile; productRef = B4689D7A801E34328DBEF21D /* ArgumentParser */; };
+		95D8FE30C50A0F511F0B5793 /* InterceptPathPass.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F669AD743D26DD9C3EC7788 /* InterceptPathPass.swift */; };
+		97E1E185D8A1C2A551A38570 /* DylibHijackPass.swift in Sources */ = {isa = PBXBuildFile; fileRef = 143208CC750913ECC6E37856 /* DylibHijackPass.swift */; };
+		9FAC0E9B457AB7F854D30D79 /* EnvAuditPass.swift in Sources */ = {isa = PBXBuildFile; fileRef = 555D0E2D6FE6482729EBDC24 /* EnvAuditPass.swift */; };
+		CF64AA9846933B682948F81B /* OssanCommand.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9854AC2601121FF6767272E0 /* OssanCommand.swift */; };
+		D5706CEF47B06F892D415E79 /* MemRegionsPass.swift in Sources */ = {isa = PBXBuildFile; fileRef = A43EDD2A03C3565B4CFE3531 /* MemRegionsPass.swift */; };
+		D6DB13C9E32E80A282B7A724 /* RWXMemPass.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE1260A2D3F88AC2520A8A8E /* RWXMemPass.swift */; };
+		F105F2EE6EF989F8C5AFE284 /* Pass.swift in Sources */ = {isa = PBXBuildFile; fileRef = D17FCD34145DE7C82FB5781B /* Pass.swift */; };
+		FD57B9EE71F67C69737126C1 /* ExecSafetyPass.swift in Sources */ = {isa = PBXBuildFile; fileRef = C193E7CDCEF55B388C24CA3C /* ExecSafetyPass.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0A92FD5F03189461DFFB1640 /* ProcessState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProcessState.swift; sourceTree = "<group>"; };
+		143208CC750913ECC6E37856 /* DylibHijackPass.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DylibHijackPass.swift; sourceTree = "<group>"; };
+		3C3C9A8D51F977F9B0D3F1CA /* MachPortsPass.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MachPortsPass.swift; sourceTree = "<group>"; };
+		419250D13AA58B30523E0ABA /* CodeIntegrityPass.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CodeIntegrityPass.swift; sourceTree = "<group>"; };
+		4317DB68D9561B9BC63BA3FE /* ESClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ESClient.swift; sourceTree = "<group>"; };
+		449C63091B6F1C09AC248F51 /* ProcFlagsPass.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProcFlagsPass.swift; sourceTree = "<group>"; };
+		555D0E2D6FE6482729EBDC24 /* EnvAuditPass.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EnvAuditPass.swift; sourceTree = "<group>"; };
+		66633B1EFEE70BB0AD121752 /* Severity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Severity.swift; sourceTree = "<group>"; };
+		8F669AD743D26DD9C3EC7788 /* InterceptPathPass.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InterceptPathPass.swift; sourceTree = "<group>"; };
+		946E6F2792B655190627268D /* FixedMmapPass.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FixedMmapPass.swift; sourceTree = "<group>"; };
+		9854AC2601121FF6767272E0 /* OssanCommand.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OssanCommand.swift; sourceTree = "<group>"; };
+		9B04AB7AB2CAAD60EECF3F84 /* FdLeakPass.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FdLeakPass.swift; sourceTree = "<group>"; };
+		A43EDD2A03C3565B4CFE3531 /* MemRegionsPass.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MemRegionsPass.swift; sourceTree = "<group>"; };
+		ACDF320B2DCD3696E1213EB1 /* ossan */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = ossan; sourceTree = BUILT_PRODUCTS_DIR; };
+		C193E7CDCEF55B388C24CA3C /* ExecSafetyPass.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExecSafetyPass.swift; sourceTree = "<group>"; };
+		C369EE2082DB4CE6B906C5A8 /* ThreadInjectPass.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThreadInjectPass.swift; sourceTree = "<group>"; };
+		CE1260A2D3F88AC2520A8A8E /* RWXMemPass.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RWXMemPass.swift; sourceTree = "<group>"; };
+		D17FCD34145DE7C82FB5781B /* Pass.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Pass.swift; sourceTree = "<group>"; };
+		F04FBA0B6741DDA2BCD0FD53 /* Report.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Report.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		ED12A6253C743DB5AB4385BD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				82CAC4F793B79ADE18FF51EF /* ArgumentParser in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0E350AE1F48B379DA92DE39D /* passes */ = {
+			isa = PBXGroup;
+			children = (
+				419250D13AA58B30523E0ABA /* CodeIntegrityPass.swift */,
+				143208CC750913ECC6E37856 /* DylibHijackPass.swift */,
+				555D0E2D6FE6482729EBDC24 /* EnvAuditPass.swift */,
+				C193E7CDCEF55B388C24CA3C /* ExecSafetyPass.swift */,
+				9B04AB7AB2CAAD60EECF3F84 /* FdLeakPass.swift */,
+				946E6F2792B655190627268D /* FixedMmapPass.swift */,
+				8F669AD743D26DD9C3EC7788 /* InterceptPathPass.swift */,
+				3C3C9A8D51F977F9B0D3F1CA /* MachPortsPass.swift */,
+				A43EDD2A03C3565B4CFE3531 /* MemRegionsPass.swift */,
+				449C63091B6F1C09AC248F51 /* ProcFlagsPass.swift */,
+				CE1260A2D3F88AC2520A8A8E /* RWXMemPass.swift */,
+				C369EE2082DB4CE6B906C5A8 /* ThreadInjectPass.swift */,
+			);
+			path = passes;
+			sourceTree = "<group>";
+		};
+		6421E787968AD420257E4DBE /* ossan */ = {
+			isa = PBXGroup;
+			children = (
+				4317DB68D9561B9BC63BA3FE /* ESClient.swift */,
+				9854AC2601121FF6767272E0 /* OssanCommand.swift */,
+				D17FCD34145DE7C82FB5781B /* Pass.swift */,
+				0A92FD5F03189461DFFB1640 /* ProcessState.swift */,
+				F04FBA0B6741DDA2BCD0FD53 /* Report.swift */,
+				66633B1EFEE70BB0AD121752 /* Severity.swift */,
+				0E350AE1F48B379DA92DE39D /* passes */,
+			);
+			path = ossan;
+			sourceTree = "<group>";
+		};
+		7DB9367DFED411F983041492 = {
+			isa = PBXGroup;
+			children = (
+				E0C7D9F82E4D8FB6001035C9 /* Sources */,
+				A320A2B3D597DA9905227CD4 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A320A2B3D597DA9905227CD4 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				ACDF320B2DCD3696E1213EB1 /* ossan */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		E0C7D9F82E4D8FB6001035C9 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				6421E787968AD420257E4DBE /* ossan */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		7F6D6743460FDC860B90B1FC /* ossan */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F06FC4205F4AE4C3B932F10E /* Build configuration list for PBXNativeTarget "ossan" */;
+			buildPhases = (
+				9ACCF526E7B3BA3E75AA7A23 /* Sources */,
+				ED12A6253C743DB5AB4385BD /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ossan;
+			packageProductDependencies = (
+				B4689D7A801E34328DBEF21D /* ArgumentParser */,
+			);
+			productName = ossan;
+			productReference = ACDF320B2DCD3696E1213EB1 /* ossan */;
+			productType = "com.apple.product-type.tool";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		3D55E94D3BACD7B5C35EDB79 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					7F6D6743460FDC860B90B1FC = {
+						ProvisioningStyle = Manual;
+					};
+				};
+			};
+			buildConfigurationList = 234A5325F09AB77BD0C0C08F /* Build configuration list for PBXProject "ossan-macos" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 7DB9367DFED411F983041492;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				A1752E1B14C2C2E232F5F216 /* XCRemoteSwiftPackageReference "swift-argument-parser" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = A320A2B3D597DA9905227CD4 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				7F6D6743460FDC860B90B1FC /* ossan */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		9ACCF526E7B3BA3E75AA7A23 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6D848D4DDC3A9F731EC85446 /* CodeIntegrityPass.swift in Sources */,
+				97E1E185D8A1C2A551A38570 /* DylibHijackPass.swift in Sources */,
+				191BECEF5F4E8301F14517D1 /* ESClient.swift in Sources */,
+				9FAC0E9B457AB7F854D30D79 /* EnvAuditPass.swift in Sources */,
+				FD57B9EE71F67C69737126C1 /* ExecSafetyPass.swift in Sources */,
+				00C04686A98CF3AD1CA6848C /* FdLeakPass.swift in Sources */,
+				7FCBAEC18D379DEFC1911F8E /* FixedMmapPass.swift in Sources */,
+				95D8FE30C50A0F511F0B5793 /* InterceptPathPass.swift in Sources */,
+				2D494911B77CF243DECCF5BD /* MachPortsPass.swift in Sources */,
+				D5706CEF47B06F892D415E79 /* MemRegionsPass.swift in Sources */,
+				CF64AA9846933B682948F81B /* OssanCommand.swift in Sources */,
+				F105F2EE6EF989F8C5AFE284 /* Pass.swift in Sources */,
+				35E0EEE5DB6611D25BABDC38 /* ProcFlagsPass.swift in Sources */,
+				2AED6DCE0884F86217A90618 /* ProcessState.swift in Sources */,
+				D6DB13C9E32E80A282B7A724 /* RWXMemPass.swift in Sources */,
+				54191D65829ED92BB054A7A2 /* Report.swift in Sources */,
+				76472781A117B9455ED3654B /* Severity.swift in Sources */,
+				2D1168A7C6BBB2D2CD20DA06 /* ThreadInjectPass.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		49F7F9ECF1D8700AF556B742 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				AUTOMATION_APPLE_EVENTS = NO;
+				CODE_SIGN_ENTITLEMENTS = ossan.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "3rd Party Mac Developer Application";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				"DEVELOPMENT_TEAM[sdk=macosx*]" = HZC9GAM648;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = NO;
+				ENABLE_RESOURCE_ACCESS_CALENDARS = NO;
+				ENABLE_RESOURCE_ACCESS_CAMERA = NO;
+				ENABLE_RESOURCE_ACCESS_CONTACTS = NO;
+				ENABLE_RESOURCE_ACCESS_LOCATION = NO;
+				ENABLE_RESOURCE_ACCESS_PHOTO_LIBRARY = NO;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				OTHER_LDFLAGS = (
+					"-lEndpointSecurity",
+					"-lbsm",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ossan.ossan;
+				RUNTIME_EXCEPTION_ALLOW_DYLD_ENVIRONMENT_VARIABLES = NO;
+				RUNTIME_EXCEPTION_ALLOW_JIT = NO;
+				RUNTIME_EXCEPTION_ALLOW_UNSIGNED_EXECUTABLE_MEMORY = NO;
+				RUNTIME_EXCEPTION_DEBUGGING_TOOL = YES;
+				RUNTIME_EXCEPTION_DISABLE_EXECUTABLE_PAGE_PROTECTION = NO;
+				RUNTIME_EXCEPTION_DISABLE_LIBRARY_VALIDATION = NO;
+				SDKROOT = macosx;
+				SWIFT_TREAT_WARNINGS_AS_ERRORS = NO;
+			};
+			name = Release;
+		};
+		5ADC1DF6084F2331B5426884 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = ossan.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				OTHER_LDFLAGS = (
+					"-lEndpointSecurity",
+					"-lbsm",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ossan.ossan;
+				SDKROOT = macosx;
+				SWIFT_TREAT_WARNINGS_AS_ERRORS = NO;
+			};
+			name = Debug;
+		};
+		A1895BF00C6F720D511FFF22 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		C09BBA037AF22108BFD168F4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		234A5325F09AB77BD0C0C08F /* Build configuration list for PBXProject "ossan-macos" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C09BBA037AF22108BFD168F4 /* Debug */,
+				A1895BF00C6F720D511FFF22 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F06FC4205F4AE4C3B932F10E /* Build configuration list for PBXNativeTarget "ossan" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5ADC1DF6084F2331B5426884 /* Debug */,
+				49F7F9ECF1D8700AF556B742 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		A1752E1B14C2C2E232F5F216 /* XCRemoteSwiftPackageReference "swift-argument-parser" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/apple/swift-argument-parser.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.3.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		B4689D7A801E34328DBEF21D /* ArgumentParser */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A1752E1B14C2C2E232F5F216 /* XCRemoteSwiftPackageReference "swift-argument-parser" */;
+			productName = ArgumentParser;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 3D55E94D3BACD7B5C35EDB79 /* Project object */;
+}

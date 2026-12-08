@@ -1,0 +1,54 @@
+# ossan-macos Progress
+
+## Iteration 1
+
+### Architecture Decisions
+- Swift + Swift Package Manager for macOS Endpoint Security integration
+- Command-line tool (not system extension) for simpler development/deployment
+- Pass-based architecture mirroring OS-SANITIZER's design
+- macOS 13+ target (ES API stability)
+
+### Mapping from OS-SANITIZER (eBPF) to macOS (ES)
+| OS-SANITIZER Pass | macOS ES Equivalent | Feasibility |
+|---|---|---|
+| access (TOCTOU) | Approximate via NOTIFY_OPEN timing | Partial - no direct access(2) hook |
+| fixed_mmap | NOTIFY_MMAP tracking | Partial - limited mmap detail |
+| rwx_mem | NOTIFY_MMAP flag inspection | Good - can check protection flags |
+| sec_file_open | NOTIFY_OPEN + stat() | Good - full file metadata available |
+| intercept_path | NOTIFY_OPEN + path walk | Good - can stat path components |
+| system_abs | NOTIFY_EXEC path check | Good - exec path is available |
+| filep_unlocked | Not feasible | No - requires userspace probe |
+| gets | Not feasible | No - requires userspace probe |
+| printf_mut | Not feasible | No - requires userspace probe |
+| system_mut | Not feasible | No - requires userspace probe |
+| memcpy/strcpy/strncpy/sprintf | Not feasible | No - requires userspace probe |
+
+### Passes NOT ported (require userspace function probes unavailable in ES)
+filep_unlocked, gets, snprintf, printf_mut, system_mut, system_abs (format string variant),
+memcpy, strcpy, strncpy, sprintf
+
+### macOS-specific additions
+- exec_safety: combines system_abs + scenario 4 (non-root owned binary run by root)
+
+
+### Implementation Complete
+- Package.swift: SPM project linking libEndpointSecurity, libBSM, ArgumentParser
+- ESClient.swift: ES client lifecycle, event dispatch, self-muting, signal handling
+- Pass.swift: protocol + es_message_t helpers (pid, path, uid, gid extraction)
+- Report.swift: formatted output matching OS-SANITIZER style
+- Severity.swift: info/warning/error with Comparable, ANSI coloring
+- ProcessState.swift: thread-safe per-pid state (NSLock-guarded maps)
+- RWXMemPass.swift: PROT_READ|WRITE|EXEC detection, MAP_JIT awareness
+- SecFileOpenPass.swift: world-writable, group-writable, root-opening-non-root-file
+- InterceptPathPass.swift: path component ownership walk via lstat()
+- ExecSafetyPass.swift: non-root-owned exec by root, world/group-writable exec
+- OssanCommand.swift: ArgumentParser CLI with --severity/--passes/--exclude-process
+- Makefile: build, sign (ad-hoc+entitlement), sign-release, run, clean
+- entitlements.plist: com.apple.developer.endpoint-security.client
+- README.md: full documentation
+
+### Verification
+- Clean build: zero warnings, zero errors
+- CLI: --help, --version, bad severity, bad pass, non-root all handled correctly
+- codesign: ES entitlement verified embedded in signed binary
+- Release build: compiles and signs successfully
